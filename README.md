@@ -144,7 +144,7 @@ Correr los notebooks en orden:
 ### 5. Correr la app
 
 ```bash
-streamlit run app/app.py
+python -m streamlit run app/app.py
 ```
 
 ---
